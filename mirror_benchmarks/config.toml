@@ -1,0 +1,10 @@
+[paths]
+data_dir = "D:/Datasets/prepared/mirror3d_nyu"
+weights_dir = "D:/Datasets/weights/mirror_segmentation"
+results_dir = "mirror_benchmarks/results"
+
+[models]
+efficientnet_lite = "efficientnet_lite.pth"
+mobilenetv3 = "mobilenetv3.pth"
+efficientnet_medium = "efficientnet_medium.pth"
+efficientnet_pruned = "efficientnet_pruned.pth"

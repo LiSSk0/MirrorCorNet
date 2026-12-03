@@ -1,0 +1,18 @@
+Author source: https://github.com/memgonzales/mirror-segmentation
+License: LICENSE.txt, copied unchanged from the authors' repository.
+
+mobilenetv3.py = models_experiments/pmdvMobileNet.py
+efficientnet_lite.py = models_experiments/pmdvEfficientNetLite.py
+efficientnet_medium.py = pmd.py
+
+Local changes only:
+- pretrained=False: full segmentation checkpoints already contain the backbone;
+- INF uses input device/dtype instead of unconditional .cuda();
+- F.upsample replaced with equivalent F.interpolate, same parameters;
+- unused backbone.resnet import removed.
+
+Architecture, forward computation, state_dict names and output sigmoid retained.
+This includes the authors' boundary-branch behavior; it was not redesigned.
+Masked pruned weights are loaded into the unchanged dense architecture after
+applying the saved NNI masks to the wrapped parameter tensors. No structural
+compression or guaranteed acceleration is claimed. NNI is not required.
