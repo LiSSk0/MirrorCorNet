@@ -37,7 +37,7 @@ MODELS = {name: WEIGHTS_DIR / path for name, path in configuration["models"].ite
 def main():
     # каждая модель получает новый процес, её память не смешивается с предыдущей,
     # чтобы замеры были в одинаковых условиях
-    benchmark = "mirror_benchmarks/scipts/benchmark.py"
+    benchmark = "mirror_benchmarks/scripts/benchmark.py"
     failures = []
     for model in MODELS_TO_RUN:
         if model not in MODELS:

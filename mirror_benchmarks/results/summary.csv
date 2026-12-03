@@ -1,1 +1,0 @@
-﻿model,run_id,status,split,protocol_id,image_count,scene_count,parameters_m,weights_mb,mean_iou,global_iou,mean_forward_ms,mean_photo_ms,p95_photo_ms,peak_ram_mib,inference_peak_ram_mib,peak_vram_mib,device,error

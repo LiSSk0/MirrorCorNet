@@ -299,5 +299,5 @@ def run(name):
 
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in cfg.MODELS:
-        raise SystemExit("Ожидается имя модели из config.toml. Точка входа: scipts/run_all.py.")
+        raise SystemExit("Ожидается имя модели из config.toml. Точка входа: scripts/run_all.py.")
     run(sys.argv[1])

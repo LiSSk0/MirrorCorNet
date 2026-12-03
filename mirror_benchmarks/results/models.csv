@@ -1,5 +1,0 @@
-﻿model,checkpoint_parameter_elements_m,weights_mb_decimal
-efficientnet_lite,15.540516,63.058964
-mobilenetv3,20.762769,83.54288
-efficientnet_medium,53.353602,215.303236
-efficientnet_pruned,53.353602,635.071037

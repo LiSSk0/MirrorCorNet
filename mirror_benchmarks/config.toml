@@ -1,7 +1,7 @@
 [paths]
 data_dir = "D:/Datasets/prepared/mirror3d_nyu"
 weights_dir = "D:/Datasets/weights/mirror_segmentation"
-results_dir = "mirror_benchmarks/results"
+results_dir = "D:/Datasets/results/mirror_benchmarks"
 
 [models]
 efficientnet_lite = "efficientnet_lite.pth"

@@ -10,7 +10,7 @@
 
 ```shell
 python -m pip install -r mirror_benchmarks/requirements.txt
-python mirror_benchmarks/scipts/run_all.py
+python mirror_benchmarks/scripts/run_all.py
 ```
 
 Пути задаются в `config.toml`:
@@ -25,10 +25,10 @@ python mirror_benchmarks/scipts/run_all.py
 корень репозитория. Конфигурация содержит текущие пути на D:; расположение данных
 меняется через значения в TOML.
 
-`scipts/run_all.py` содержит список `MODELS_TO_RUN` и общие параметры измерений.
-Список может включать все модели или их подмножество. `scipts/benchmark.py`
+`scripts/run_all.py` содержит список `MODELS_TO_RUN` и общие параметры измерений.
+Список может включать все модели или их подмножество. `scripts/benchmark.py`
 реализует загрузку, обработку изображений и сбор метрик. Архитектуры и лицензия
-находятся в `scipts/models`, предыдущая структура — в `_archive`.
+находятся в `scripts/models`, предыдущая структура — в `_archive`.
 
 ## Модели
 
@@ -92,8 +92,8 @@ CRF и letterbox отключены. Вероятность возвращает
 из JSON-отчётов. Строки `failed` и `interrupted` предназначены для диагностики.
 Открытый в Excel CSV может блокировать обновление таблицы.
 
-В штатной папке `results` также находятся `models.csv` с известными размерами
+В папке результатов также находятся `models.csv` с известными размерами
 кандидатов и `per_image_template.csv` с образцом столбцов подробной таблицы.
 
 Архитектуры взяты из [репозитория авторов](https://github.com/memgonzales/mirror-segmentation).
-Лицензия и перечень адаптаций сохранены в `scipts/models`.
+Лицензия и перечень адаптаций сохранены в `scripts/models`.
